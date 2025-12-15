@@ -1,0 +1,7 @@
+services:
+  tc-hello:
+    build: .
+    container_name: tc-hello
+    ports:
+      - "3000:80"
+    restart: unless-stopped
